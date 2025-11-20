@@ -332,7 +332,7 @@ with DAG(
             website = EXCLUDED.website,
             city = EXCLUDED.city,
             company_name = EXCLUDED.company_name,
-            updated_at = CURRENT_TIMESTAMP;
+            -- updated_at = CURRENT_TIMESTAMP;
         """
         
         hook.run(sql)
